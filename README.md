@@ -39,10 +39,10 @@
 
 - [מאגר הפרויקט וקוד המקור](https://github.com/avicp2023/night-light-mini)
 - [עמוד הורדות Releases](https://github.com/avicp2023/night-light-mini/releases)
-- [הורדת חבילת התקנה DEB ל־Linux Mint 21/22 ו־Ubuntu 22.04/24.04 – גרסה 0.03](https://github.com/avicp2023/night-light-mini/releases/download/v0.03/night-light-mini_0.3.0-1_amd64.deb)
+- [הורדת חבילת התקנה DEB ל־Linux Mint 21/22 ו־Ubuntu 22.04/24.04 – גרסה 0.04](https://github.com/avicp2023/night-light-mini/releases/download/v0.04/night-light-mini_0.4.0-1_amd64.deb)
 - [הורדת קובץ Linux נייד](https://github.com/avicp2023/night-light-mini/releases/download/v0.03/NightLightMini)
 
-חבילת ה־DEB מתקינה גם קיצור דרך בתפריט היישומים. נדרשת סביבת X11; Wayland אינו נתמך בגרסה זו.
+חבילת ה־DEB מתקינה גם קיצור דרך להפעלת התוכנה וגם אפשרות נפרדת להסרתה בתפריט היישומים. לחיצה חוזרת על קיצור הדרך תציג את החלון הקיים גם כשהתוכנה ברקע. נדרשת סביבת X11; Wayland אינו נתמך בגרסה זו.
 
 ---
 
