@@ -12,7 +12,7 @@
 
 - [מאגר הפרויקט וקוד המקור](https://github.com/avicp2023/budget-manager)
 - [הורדת גרסאות APK](https://github.com/avicp2023/budget-manager/releases)
-- [הורדת APK האחרונה – v2.7.0](https://github.com/avicp2023/budget-manager/releases/download/v2.7.0/nihul-taktziv-v2.7.0.apk)
+- [הורדת APK האחרונה – v2.8.0](https://github.com/avicp2023/budget-manager/releases/download/v2.8.0/nihul-taktziv-v2.8.0.apk)
 
 דרישה: Android 8 ומעלה. הממשק בעברית ובכיווניות מימין לשמאל.
 
